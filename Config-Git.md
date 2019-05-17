@@ -11,4 +11,6 @@
     - Open command prompt in newly created `rssd` directory
     - Verify setup.py file is in directory
     - type `pip install -e .`
-
+      - default library location is LIB\\site-packages\\rssd\\
+      - above command redirects rssd imports to this directory
+      - type `pip list` to verify
