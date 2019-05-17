@@ -3,7 +3,7 @@
 python -m pip install rssd
 ```
 
-### Running
+### Running Examples
 
 #### Method 1
 
