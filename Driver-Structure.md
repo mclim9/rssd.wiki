@@ -13,7 +13,7 @@
   - **yaVISA.query(sSCPI)**: Query SCPI command
   - **yaVISA.jav_logscpi()**: Turn on "SCPI to file"
   - **yaVISA.jav_OPC_Wait(sCmd)**: Wait for longer commands.
-  - Please see **yaVISA.py*- for full list of commands.
+  - Please see [**yaVISA.py*](https://github.com/mclim9/rssd/blob/master/rssd/yaVISA.py)- for full list of commands.
 
 ## Specific Instrument Drivers
 
