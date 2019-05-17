@@ -2,7 +2,7 @@
   - Overview: pyvisa &rarr; yaVISA.py &rarr; &lt;**instr**&gt;\_Common.py &rarr; &lt;**instr**&gt;\_&lt;OptionName&gt;\_Kxx.py
   - Example : pyvisa &rarr; yaVISA &rarr; FSW_Common.py &rarr; FSW_5GNR_K144.py
   - yaVISA master class
-     - class w/ K2 pyVISA object
+     - yaVISA.K2 = pyVISA object
      - methods are commonly used functions.
   - &lt;**instr**&gt;_Common inherit from yaVISA
   - &lt;**instr**&gt;_Common_Kxx inherits from &lt;**instr**&gt;_Common
