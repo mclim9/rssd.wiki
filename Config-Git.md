@@ -8,7 +8,7 @@
     - Goto desired directory and right click mouse[![](https://paulbouwer.files.wordpress.com/2011/01/git_part3_clone4.png)](https://tortoisegit.org/)
     - Enter URL: https://github.com/mclim9/rssd.git [![](https://tortoisegit.org/docs/tortoisegit/images/GitClone.png)](https://tortoisegit.org/docs/tortoisegit/tgit-dug-clone.html)
   - Make Developer Version
-    - Open command prompt in newly created RSSD
+    - Open command prompt in newly created `rssd` directory
     - Verify setup.py file is in directory
     - type `pip install -e .`
 
