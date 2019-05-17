@@ -8,8 +8,8 @@
   - OSP: Switch Driver
   - NRQ: Frequency Selective Power Sensor
 
-- Example code
-  - Automated test examples (see below table)
+- [Example](https://github.com/mclim9/rssd/tree/master/rssd/examples) code
+  - Automated test [examples](https://github.com/mclim9/rssd/tree/master/rssd/examples)
   - Instrument speed/repeatability evaluation
   - Proof of concept/Demo code
 
