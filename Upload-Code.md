@@ -1,0 +1,14 @@
+- Commit Code
+  - TortoiseGit
+    - RtClick Select 'Git Commit...'Master'`
+    - Enter commit message
+    - Click `Commit` button
+    - Click `Push` button to upload to GitHub
+      - Verify "Success (xxxx ms.…" is displayed in blue font
+
+- Upload Code
+  - Go to top directory
+  - TortoiseGit
+    - RtClick Select `Git ..Sync`
+    - Select Remote URL & Remote Branch
+    - Click on `Push'
