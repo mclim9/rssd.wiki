@@ -1,8 +1,14 @@
-- Get GIT
+- Method1: Command line GIT
   - Download and install https://git-scm.com/downloads
   - Goto desired location
   - type `git clone https://github.com/mclim9/rssd.git`
-- Optional (Graphical GIT interaction)
+- Method2: Windows GUI GIT
+  - Download and install https://git-scm.com/downloads
   - Download and install https://tortoisegit.org/
-  - [![](https://tortoisegit.org/docs/tortoisegit/images/ExplorerFileMenuFileShortcut.png)](https://tortoisegit.org/)
+    - Goto desired directory and right click mouse[![](https://paulbouwer.files.wordpress.com/2011/01/git_part3_clone4.png)](https://tortoisegit.org/)
+    - Enter URL: https://github.com/mclim9/rssd.git [![](https://tortoisegit.org/docs/tortoisegit/images/GitClone.png)](https://tortoisegit.org/docs/tortoisegit/tgit-dug-clone.html)
+  - Make Developer Version
+    - Open command prompt in newly created RSSD
+    - Verify setup.py file is in directory
+    - type `pip install -e .`
 
