@@ -1,6 +1,14 @@
 - Driver Structure:
-  - Common Driver Call: pyvisa &rarr; yaVISA.py &rarr; &lt;**instr**&gt;\_Common.py &rarr;
-  - Instrument Options: pyvisa &rarr; yaVISA.py &rarr; &lt;**instr**&gt;\_Common.py &rarr; &lt;**instr**&gt;\_&lt;OptionName&gt;\_Kxx.py
+  - Overview: 
+    - pyvisa &rarr; yaVISA.py &rarr; &lt;**instr**&gt;\_Common.py &rarr; &lt;**instr**&gt;\_&lt;OptionName&gt;\_Kxx.py
+    - Example: pyvisa 
+  - yaVISA class
+     - class w/ K2 pyVISA object
+     - methods are commonly used functions.
+  - &lt;**instr**&gt;_Common inherit from yaVISA
+  - &lt;**instr**&gt;_Common_Kxx inherits from &lt;**instr**&gt;_Common
+  - 
+
 - yaVISA: pyvisa wrapper
   - **yaVISA.jav_Open(sFileName, sLogFile)**: Open VISA link
   - **yaVISA.write(sSCPI)**: Write SCPI command
