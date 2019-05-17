@@ -1,6 +1,6 @@
 - Method1: Command line GIT
   - Download and install https://git-scm.com/downloads
-  - Goto desired location
+  - Goto desired folder location
   - type `git clone https://github.com/mclim9/rssd.git`
 - Method2: Windows GUI GIT
   - Download and install https://git-scm.com/downloads
