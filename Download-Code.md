@@ -1,4 +1,6 @@
-## Clone Repository
+https://help.github.com/en/articles/cloning-a-repository
+
+## [Clone Repository](https://help.github.com/en/articles/cloning-a-repository)
 - Method1: Command line GIT
   - Download and install https://git-scm.com/downloads
   - Goto desired folder location
