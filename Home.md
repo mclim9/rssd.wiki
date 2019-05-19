@@ -1,4 +1,5 @@
 ## Description
+- Open source python drivers and examples.  Get up and running faster w/ freely available code
 - Example python drivers
   - FSW: Vector Spectrum Analyzer, VSA
   - SMW: Vector Signal Generator, VSG
