@@ -15,7 +15,7 @@
   - Proof of concept/Demo code
 
 - RSSD is in development
-  - Package APIs **may*- change.
+  - Package APIs *may*- change.
   - We recommend users "freeze/save" package version prior to use.
   - **SW is provided as is**
 
